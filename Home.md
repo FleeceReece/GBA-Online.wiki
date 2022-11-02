@@ -1,4 +1,4 @@
-Welcome to the GBA wiki!
+# Welcome to the GBA wiki!
 
 Game Controls: D-Pad=arrow keys, B=z, X=a, L=a, R=s, Start=enter, and Select=shift.
 
